@@ -338,3 +338,8 @@ Blunt, high-density operator voice. Short sentences and stacked lists. Concrete 
 ### From public writing (2026-11-15 incremental)
 254. "So ignorance isn't blocking you, cowardice is." — X — https://x.com/AlexHormozi/status/2121664726040269022 (2026-11-14)
 255. "99% of problems can be solved with brutal unrelenting violent effort." — X — https://x.com/AlexHormozi/status/2121697062509253042 (2026-11-14)
+
+### From public writing (2026-11-24 incremental)
+256. "It’s more important to learn to love anything you do than it is to only do what you love." — X — https://x.com/AlexHormozi/status/2124542701848998228 (2026-11-22)
+257. "The most valuable skill in life is learning the correct time and amount to give a fuck, including not at all." — X — https://x.com/AlexHormozi/status/2124508261990961492 (2026-11-22)
+258. "Anything that looks easy only looks easy because you haven't done it yet." / "No one is more confident than the ignorant." — X — https://x.com/AlexHormozi/status/2123928581177069935 (2026-11-20)

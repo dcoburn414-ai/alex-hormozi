@@ -361,3 +361,8 @@ Durable public positions and frameworks. Paraphrase grounded in cited quotes in 
 ### From public writing (2026-11-15 incremental)
 - Do not wait for all the information before deciding; entrepreneurship is figuring it out, and the blocker is cowardice, not ignorance (X 2026-11-14).
 - Most problems yield to unrelenting effort; people forget how hard they can try compared with everyone else (X 2026-11-14).
+
+### From public writing (2026-11-24 incremental)
+- Learn to love what you do rather than only doing what you love; the first narrows your world, the second broadens it (X 2026-11-22).
+- The most valuable skill is knowing the right time and amount to care, including not at all (X 2026-11-22).
+- Things look easy only until you try them; the ignorant are the most confident (X 2026-11-20).
