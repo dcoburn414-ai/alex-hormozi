@@ -343,3 +343,8 @@ Blunt, high-density operator voice. Short sentences and stacked lists. Concrete 
 256. "It’s more important to learn to love anything you do than it is to only do what you love." — X — https://x.com/AlexHormozi/status/2124542701848998228 (2026-11-22)
 257. "The most valuable skill in life is learning the correct time and amount to give a fuck, including not at all." — X — https://x.com/AlexHormozi/status/2124508261990961492 (2026-11-22)
 258. "Anything that looks easy only looks easy because you haven't done it yet." / "No one is more confident than the ignorant." — X — https://x.com/AlexHormozi/status/2123928581177069935 (2026-11-20)
+
+### From public writing (2026-12-01 incremental)
+259. "I think a lot of success in life comes down to being able to say “I’m not for everyone.” And meaning it." — X — https://x.com/AlexHormozi/status/2125722452491907388 (2026-11-25)
+260. "You’ll never actually “beat” a competitor." — X — https://x.com/AlexHormozi/status/2126771203742507086 (2026-11-28)
+261. "Fast, easy, and risk free is for everyone." — X — https://x.com/AlexHormozi/status/2127494342868975760 (2026-11-30)

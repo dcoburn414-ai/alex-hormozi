@@ -366,3 +366,8 @@ Durable public positions and frameworks. Paraphrase grounded in cited quotes in 
 - Learn to love what you do rather than only doing what you love; the first narrows your world, the second broadens it (X 2026-11-22).
 - The most valuable skill is knowing the right time and amount to care, including not at all (X 2026-11-22).
 - Things look easy only until you try them; the ignorant are the most confident (X 2026-11-20).
+
+### From public writing (2026-12-01 incremental)
+- Success comes from being able to say "I'm not for everyone" and meaning it (X 2026-11-25)
+- You never beat a competitor; they eventually just stop fighting you (X 2026-11-28)
+- Fast, easy, risk-free is for everyone; to have what others don't you must do what they won't (X 2026-11-30)
