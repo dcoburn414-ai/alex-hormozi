@@ -371,3 +371,13 @@ Durable public positions and frameworks. Paraphrase grounded in cited quotes in 
 - Success comes from being able to say "I'm not for everyone" and meaning it (X 2026-11-25)
 - You never beat a competitor; they eventually just stop fighting you (X 2026-11-28)
 - Fast, easy, risk-free is for everyone; to have what others don't you must do what they won't (X 2026-11-30)
+
+### From public writing (2026-12-08 incremental)
+- Hiring for experience is a mistake: circumstances never repeat, experienced hires copy-paste solutions that no longer work, and they're less hungry; smart & hungry > track record. Hire for rate of learning (intelligence x work ethic, plus your training process) rather than years of experience (X thread 'Harsh business lessons I learned in 2026' 2026-12-02, https://x.com/AlexHormozi/status/2128161469443494393; YT Lrew77330hc 2026-12-06).
+- Managers don't scale you, flat does: management is a coordination tax, A-players don't need micromanaging so you can have far more than 7 direct reports, and if you can't remove managers the talent isn't good enough (X thread 2026-12-02, https://x.com/AlexHormozi/status/2128161493321699729; YT Lrew77330hc lesson 8).
+- The cost of settling is higher than the cost of failure because settling is permanent (X 2026-12-03, https://x.com/AlexHormozi/status/2128511240502911067).
+- Growth is like an accordion: you grow, then contract. Expanding without any cutting is a leading indicator of low standards; if you aren't cutting, you have problems draining you (X 2026-12-07, https://x.com/AlexHormozi/status/2129799059611512978).
+- Changed his mind on centralization: with two revenue lines it's better to run two fully focused teams; more payroll, but much faster because they don't constantly coordinate (X 2026-12-07, https://x.com/AlexHormozi/status/2129965406605517060).
+- The leader must be the most undiluted version of the values they want spread; values are caught, not taught; modeling > explanation (X 2026-12-07, https://x.com/AlexHormozi/status/2130086202216718519).
+- Every new hire should receive a bucket of AI skills from the department and bring a bucket of their own, so each person raises the team's output and vice versa (X 2026-12-04, https://x.com/AlexHormozi/status/2128866858472505834).
+- An underperforming team you can't diagnose is always the leader; litmus test: if the leader vanished tomorrow and everything kept working, they're doing nothing. The last un-outsourceable job of the leader is to hold the standard, and the person with the highest standard should be in charge (X 2026-12-01, https://x.com/AlexHormozi/status/2127769760809312595; YT Lrew77330hc lessons 10-11).

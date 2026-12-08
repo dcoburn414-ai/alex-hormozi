@@ -348,3 +348,11 @@ Blunt, high-density operator voice. Short sentences and stacked lists. Concrete 
 259. "I think a lot of success in life comes down to being able to say “I’m not for everyone.” And meaning it." — X — https://x.com/AlexHormozi/status/2125722452491907388 (2026-11-25)
 260. "You’ll never actually “beat” a competitor." — X — https://x.com/AlexHormozi/status/2126771203742507086 (2026-11-28)
 261. "Fast, easy, and risk free is for everyone." — X — https://x.com/AlexHormozi/status/2127494342868975760 (2026-11-30)
+
+### From public writing (2026-12-08 incremental)
+262. "Smart & hungry > track record." — X — https://x.com/AlexHormozi/status/2128161469443494393 (2026-12-02)
+263. "The cost of settling is higher than the cost of failure because settling is permanent." — X — https://x.com/AlexHormozi/status/2128511240502911067 (2026-12-03)
+264. "No matter what industry you are in, you do not have a strong enough allergy to mediocrity." — X — https://x.com/AlexHormozi/status/2128977457743360024 (2026-12-04)
+265. "Growth is like an accordion. You grow. Then you contract." — X — https://x.com/AlexHormozi/status/2129799059611512978 (2026-12-07)
+266. "Like parenting, values are caught not taught." / "Modeling > explanation." — X — https://x.com/AlexHormozi/status/2130086202216718519 (2026-12-07)
+267. "the worst person on your team is your actual standard" — YT (own, solo) "45 Minutes To Understand Business For The Rest of Your Life" — https://www.youtube.com/watch?v=Lrew77330hc (2026-12-06)
